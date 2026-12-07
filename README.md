@@ -1,4 +1,4 @@
-<img width="480" height="270" alt="webradio_firmware_demo_preview" src="https://github.com/user-attachments/assets/5c3e57bf-98cc-4da3-9e7a-4ae69660781a" />
+<center><img width="480" height="270" alt="webradio_firmware_demo_preview" src="https://github.com/user-attachments/assets/5c3e57bf-98cc-4da3-9e7a-4ae69660781a" /></center>
 
 
 # WebRadio-Firmware (`v1.0.1`) — **FREE IoT Edition** (ESP32-S3 / ESP32)
