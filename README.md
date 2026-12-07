@@ -1,3 +1,6 @@
+<img width="480" height="270" alt="webradio_firmware_demo_preview" src="https://github.com/user-attachments/assets/5c3e57bf-98cc-4da3-9e7a-4ae69660781a" />
+
+
 # WebRadio-Firmware (`v1.0.1`) — **FREE IoT Edition** (ESP32-S3 / ESP32)
 
 **Folder:** `WebRadio-Firmware/` *(separate from `WebRadio/` phone app, `WebRadio-Extension/` Chrome/Edge extension & `WebRadio-For-SmartWatch/` Wear OS watch app)*  
@@ -8,6 +11,8 @@
 A futuristic, Sci-Fi HUD internet web radio, podcast player & offline ambient DSP synthesizer firmware built for **M5Stack Cardputer**, **Cardputer-Adv**, **Cardputer Mesh** (`ES8311` + `NS4150B` + `3.5mm` jack), **M5Stack CoreS3/Core2**, and **generic ESP32-S3 / ESP32 boards** with external I2S DACs.
 
 ---
+
+<img width="1920" height="1080" alt="banner_1920x1080" src="https://github.com/user-attachments/assets/cd477aa5-4ea9-4461-ab14-087db95f9b3c" />
 
 ## Supported IoT Hardware
 
@@ -57,6 +62,8 @@ A futuristic, Sci-Fi HUD internet web radio, podcast player & offline ambient DS
 | **`` ` `` / `ESC`** | Back to Main Tuner |
 
 ---
+
+<img width="1280" height="720" alt="thumbnail_youtube_1280x720" src="https://github.com/user-attachments/assets/2f7cface-784b-4414-ab06-e8a21f8d93ee" />
 
 ## Quick Rebuild & Docs
 ```powershell
